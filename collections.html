@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Luxora's curated seasonal collections — Summer Sun & Sand and Winter Velvet Nights. Premium fabrics for every season.">
+  <title>Collections — Luxora Textiles</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="loading">
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+  <div id="page-loader"><p class="loader-logo">Luxora</p><div class="loader-bar-wrap"><div class="loader-bar"></div></div></div>
+  <div id="toast-container"></div>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">Lux<span>ora</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="collections.html" class="nav-link active">Collections</a></li>
+        <li><a href="products.html" class="nav-link">Products</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-icon-btn"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+        <button class="nav-icon-btn" style="position:relative"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="nav-cart-count" style="display:none">0</span></button>
+        <button class="nav-hamburger" id="nav-hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+  <div class="nav-mobile-menu" id="nav-mobile-menu">
+    <a href="index.html" class="nav-mobile-link">Home</a>
+    <a href="collections.html" class="nav-mobile-link">Collections</a>
+    <a href="products.html" class="nav-mobile-link">Products</a>
+    <a href="about.html" class="nav-mobile-link">About</a>
+    <a href="contact.html" class="nav-mobile-link">Contact</a>
+  </div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="orb orb-1" style="top:20%;right:10%;position:absolute;pointer-events:none"></div>
+    <div class="container">
+      <nav class="breadcrumb" style="margin-bottom:var(--space-lg)">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-sep">›</span>
+        <span>Collections</span>
+      </nav>
+      <p class="section-label" data-reveal="fade">Curated Selections</p>
+      <h1 class="page-hero-title" data-reveal>
+        Our <span class="shimmer-text">Collections</span>
+      </h1>
+      <p class="section-subtitle" data-reveal data-delay="200">
+        Expertly curated seasonal collections, each telling a unique story through the language of fabric.
+      </p>
+    </div>
+  </section>
+
+  <!-- Featured Hero Collection -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="collection-hero-card" data-reveal="scale">
+        <img src="assets/images/collection_summer.png" alt="Sun & Sand Collection">
+        <div class="collection-hero-info">
+          <span class="badge badge-gold" style="margin-bottom:var(--space-md)">New Collection</span>
+          <p class="section-label" style="margin-bottom:var(--space-xs)">Summer 2026</p>
+          <h2 style="font-family:var(--font-display);font-size:clamp(1.8rem,4vw,3rem);font-weight:800;margin-bottom:var(--space-sm)">
+            Sun &amp; Sand
+          </h2>
+          <p style="font-family:var(--font-serif);font-size:1rem;color:rgba(240,235,224,0.7);margin-bottom:var(--space-lg);max-width:460px;line-height:1.6">
+            Light breathable fabrics in warm sandy beige, terracotta and sage — designed for
+            the sun-drenched days of summer styling.
+          </p>
+          <a href="products.html" class="btn btn-primary ripple-btn">
+            Shop Summer Collection
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections Grid -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="collections-grid">
+        <!-- Winter Collection -->
+        <div class="collection-card" data-reveal data-delay="100">
+          <img src="assets/images/collection_winter.png" alt="Velvet Nights">
+          <div class="collection-card-info">
+            <p class="section-label" style="margin-bottom:var(--space-xs)">Winter 2025</p>
+            <h3 class="collection-name">Velvet Nights</h3>
+            <p class="collection-count">38 Fabrics</p>
+            <a href="products.html" class="btn btn-outline" style="padding:10px 24px">Explore →</a>
+          </div>
+        </div>
+
+        <!-- Silk Edit -->
+        <div class="collection-card" data-reveal data-delay="200">
+          <img src="assets/images/fabric_silk.png" alt="The Silk Edit">
+          <div class="collection-card-info">
+            <p class="section-label" style="margin-bottom:var(--space-xs)">Evergreen</p>
+            <h3 class="collection-name">The Silk Edit</h3>
+            <p class="collection-count">24 Fabrics</p>
+            <a href="products.html" class="btn btn-outline" style="padding:10px 24px">Explore →</a>
+          </div>
+        </div>
+
+        <!-- Natural Fibers -->
+        <div class="collection-card" data-reveal data-delay="300">
+          <img src="assets/images/fabric_linen.png" alt="Natural Fibers">
+          <div class="collection-card-info">
+            <p class="section-label" style="margin-bottom:var(--space-xs)">Sustainable</p>
+            <h3 class="collection-name">Natural Fibers</h3>
+            <p class="collection-count">31 Fabrics</p>
+            <a href="products.html" class="btn btn-outline" style="padding:10px 24px">Explore →</a>
+          </div>
+        </div>
+
+        <!-- Velvet Luxe -->
+        <div class="collection-card" data-reveal data-delay="400">
+          <img src="assets/images/fabric_velvet.png" alt="Velvet Luxe">
+          <div class="collection-card-info">
+            <p class="section-label" style="margin-bottom:var(--space-xs)">Premium</p>
+            <h3 class="collection-name">Velvet Luxe</h3>
+            <p class="collection-count">16 Fabrics</p>
+            <a href="products.html" class="btn btn-outline" style="padding:10px 24px">Explore →</a>
+          </div>
+        </div>
+
+        <!-- Wool & Warmth -->
+        <div class="collection-card" data-reveal data-delay="500">
+          <img src="assets/images/fabric_wool.png" alt="Wool & Warmth">
+          <div class="collection-card-info">
+            <p class="section-label" style="margin-bottom:var(--space-xs)">Autumn/Winter</p>
+            <h3 class="collection-name">Wool &amp; Warmth</h3>
+            <p class="collection-count">22 Fabrics</p>
+            <a href="products.html" class="btn btn-outline" style="padding:10px 24px">Explore →</a>
+          </div>
+        </div>
+
+        <!-- Cotton Comfort -->
+        <div class="collection-card" data-reveal data-delay="600">
+          <img src="assets/images/fabric_cotton.png" alt="Cotton Comfort">
+          <div class="collection-card-info">
+            <p class="section-label" style="margin-bottom:var(--space-xs)">Everyday</p>
+            <h3 class="collection-name">Cotton Comfort</h3>
+            <p class="collection-count">29 Fabrics</p>
+            <a href="products.html" class="btn btn-outline" style="padding:10px 24px">Explore →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Custom Collection CTA -->
+  <section class="section-sm" style="background:var(--clr-bg-2);border-top:1px solid var(--clr-border)">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-2xl);align-items:center">
+        <div data-reveal="left">
+          <p class="section-label">Bespoke Service</p>
+          <h2 style="font-family:var(--font-display);font-size:2rem;font-weight:700;margin-bottom:var(--space-md)">
+            Need a <span class="text-gold">custom</span> collection?
+          </h2>
+          <p style="font-family:var(--font-serif);font-size:1rem;color:var(--clr-text-muted);line-height:1.7;margin-bottom:var(--space-xl)">
+            Our team can curate a bespoke collection tailored to your brand's aesthetic,
+            season, and budget. From concept to delivery, we handle everything.
+          </p>
+          <a href="contact.html" class="btn btn-primary btn-magnetic ripple-btn">
+            Request Bespoke Curation
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-md)" data-reveal="right" data-delay="200">
+          <div class="stat-item" style="text-align:center">
+            <div class="stat-number" data-counter="6" data-suffix="">0</div>
+            <div class="stat-label">Active Collections</div>
+          </div>
+          <div class="stat-item" style="text-align:center">
+            <div class="stat-number" data-counter="160" data-suffix="+">0+</div>
+            <div class="stat-label">Fabric Options</div>
+          </div>
+          <div class="stat-item" style="text-align:center">
+            <div class="stat-number" data-counter="4" data-suffix="">0</div>
+            <div class="stat-label">Seasons/Year</div>
+          </div>
+          <div class="stat-item" style="text-align:center">
+            <div class="stat-number" data-counter="100" data-suffix="%">0%</div>
+            <div class="stat-label">Premium Quality</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="section-sm">
+    <div class="container">
+      <div class="newsletter-section" data-reveal="scale">
+        <p class="section-label" style="justify-content:center">Early Access</p>
+        <h2 class="section-title" style="margin-bottom:var(--space-md)">Be first to see new collections</h2>
+        <p class="section-subtitle" style="margin:var(--space-md auto var(--space-2xl)">Subscribe for early access to collection drops, exclusive previews and special offers.</p>
+        <form id="newsletter-form" class="newsletter-form" style="margin:0 auto;justify-content:center">
+          <input type="email" class="newsletter-input" placeholder="Your email address" required id="newsletter-email">
+          <button type="submit" class="btn btn-primary ripple-btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><div class="footer-brand-logo">Luxora</div><p class="footer-brand-desc">Premium textiles for designers, creators, and dreamers.</p><div class="footer-social"><a href="#" class="footer-social-link"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg></a></div></div>
+        <div><p class="footer-heading">Collections</p><ul class="footer-links"><li><a href="collections.html" class="footer-link">Summer 2026</a></li><li><a href="collections.html" class="footer-link">Velvet Nights</a></li><li><a href="collections.html" class="footer-link">The Silk Edit</a></li></ul></div>
+        <div><p class="footer-heading">Company</p><ul class="footer-links"><li><a href="about.html" class="footer-link">About Us</a></li><li><a href="contact.html" class="footer-link">Contact</a></li></ul></div>
+        <div><p class="footer-heading">Support</p><ul class="footer-links"><li><a href="#" class="footer-link">FAQ</a></li><li><a href="#" class="footer-link">Shipping</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p class="footer-copyright">© 2026 Luxora Textiles.</p><div class="footer-legal"><a href="#">Privacy</a><a href="#">Terms</a></div></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/panels.js"></script>
+  <script src="js/api.js" type="module"></script>
+</body>
+</html>

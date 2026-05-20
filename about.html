@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Luxora Textiles — our story, craftsmanship, sustainability commitments and the people behind the premium fabrics.">
+  <title>About Us — Luxora Textiles</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="loading">
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+  <div id="page-loader"><p class="loader-logo">Luxora</p><div class="loader-bar-wrap"><div class="loader-bar"></div></div></div>
+  <div id="toast-container"></div>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">Lux<span>ora</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="collections.html" class="nav-link">Collections</a></li>
+        <li><a href="products.html" class="nav-link">Products</a></li>
+        <li><a href="about.html" class="nav-link active">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-icon-btn"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+        <button class="nav-icon-btn" style="position:relative"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="nav-cart-count" style="display:none">0</span></button>
+        <button class="nav-hamburger" id="nav-hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+  <div class="nav-mobile-menu" id="nav-mobile-menu">
+    <a href="index.html" class="nav-mobile-link">Home</a>
+    <a href="collections.html" class="nav-mobile-link">Collections</a>
+    <a href="products.html" class="nav-mobile-link">Products</a>
+    <a href="about.html" class="nav-mobile-link">About</a>
+    <a href="contact.html" class="nav-mobile-link">Contact</a>
+  </div>
+
+  <!-- About Hero -->
+  <section class="about-hero">
+    <div class="about-hero-bg"></div>
+    <div class="orb orb-1" style="top:20%;right:20%;position:absolute"></div>
+    <div class="orb orb-2" style="bottom:10%;left:15%;position:absolute"></div>
+    <div class="container">
+      <nav class="breadcrumb" style="margin-bottom:var(--space-lg)">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-sep">›</span>
+        <span>About</span>
+      </nav>
+      <p class="section-label" data-reveal="fade">Est. 1999</p>
+      <h1 class="section-title" style="font-size:clamp(2.5rem,6vw,4.5rem);max-width:700px" data-reveal>
+        The art of <span class="shimmer-text">exceptional</span><br>textile making
+      </h1>
+      <div class="divider-gold" style="margin:var(--space-xl) 0" data-reveal data-delay="200"></div>
+      <p style="font-family:var(--font-serif);font-size:1.15rem;color:var(--clr-text-muted);max-width:600px;line-height:1.75" data-reveal data-delay="300">
+        For over 25 years, Luxora has been the trusted partner of designers, stylists, and
+        fashion houses who demand nothing short of perfection in every thread.
+      </p>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <div class="marquee-item"><span class="marquee-dot"></span> Italian Craftsmanship</div>
+      <div class="marquee-item"><span class="marquee-dot"></span> Belgian Flax</div>
+      <div class="marquee-item"><span class="marquee-dot"></span> Sustainable Practices</div>
+      <div class="marquee-item"><span class="marquee-dot"></span> Fair Trade Certified</div>
+      <div class="marquee-item"><span class="marquee-dot"></span> GOTS Organic</div>
+      <div class="marquee-item"><span class="marquee-dot"></span> Zero Waste Goal</div>
+      <div class="marquee-item"><span class="marquee-dot"></span> Family Heritage</div>
+      <div class="marquee-item"><span class="marquee-dot"></span> Generational Craft</div>
+      <div class="marquee-item"><span class="marquee-dot"></span> Italian Craftsmanship</div>
+      <div class="marquee-item"><span class="marquee-dot"></span> Belgian Flax</div>
+      <div class="marquee-item"><span class="marquee-dot"></span> Sustainable Practices</div>
+      <div class="marquee-item"><span class="marquee-dot"></span> Fair Trade Certified</div>
+      <div class="marquee-item"><span class="marquee-dot"></span> GOTS Organic</div>
+      <div class="marquee-item"><span class="marquee-dot"></span> Zero Waste Goal</div>
+      <div class="marquee-item"><span class="marquee-dot"></span> Family Heritage</div>
+      <div class="marquee-item"><span class="marquee-dot"></span> Generational Craft</div>
+    </div>
+  </div>
+
+  <!-- Story Section -->
+  <section class="section">
+    <div class="container">
+      <div class="brand-story">
+        <div data-reveal="left">
+          <p class="section-label">Our Beginnings</p>
+          <h2 class="section-title">A family's<br>lifelong <span class="text-gold">passion</span></h2>
+          <div class="divider-gold" style="margin:var(--space-lg) 0"></div>
+          <p style="font-family:var(--font-serif);font-size:1.05rem;color:var(--clr-text-muted);line-height:1.75;margin-bottom:var(--space-lg)">
+            Luxora was born in a small atelier in Como, Italy in 1999, founded by master weaver
+            Giovanni Ferretti and his wife, Francesca. What started as a humble workshop supplying
+            local couturiers has grown into an internationally acclaimed textile house.
+          </p>
+          <p style="font-family:var(--font-serif);font-size:1.05rem;color:var(--clr-text-muted);line-height:1.75;margin-bottom:var(--space-lg)">
+            Today, their children lead the company with the same founding philosophy:
+            <strong style="color:var(--clr-text)">"Every fabric must be worthy of the vision it serves."</strong>
+          </p>
+          <p style="font-family:var(--font-serif);font-size:1.05rem;color:var(--clr-text-muted);line-height:1.75;margin-bottom:var(--space-2xl)">
+            We partner directly with 47 mills across 12 countries, ensuring fair practices,
+            transparent supply chains, and uncompromising quality at every step.
+          </p>
+          <a href="contact.html" class="btn btn-primary btn-magnetic ripple-btn">
+            Get in Touch
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="brand-story-image" data-reveal="right" data-delay="200">
+          <img src="assets/images/about_workshop.png" alt="Our workshop" loading="lazy">
+          <div class="brand-story-frame"></div>
+          <div class="brand-story-badge">
+            <div class="number">47</div>
+            <div class="label">Partner<br>Mills</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="section" style="background:var(--clr-bg-2);border-top:1px solid var(--clr-border);border-bottom:1px solid var(--clr-border)">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:var(--space-2xl)">
+        <p class="section-label" style="justify-content:center" data-reveal="fade">What We Stand For</p>
+        <h2 class="section-title" data-reveal>Our core <span class="text-gold">values</span></h2>
+      </div>
+      <div class="about-values-grid">
+        <div class="about-value-card" data-reveal data-delay="100">
+          <div class="about-value-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Uncompromising Quality</h3>
+          <p>Every fabric undergoes rigorous quality control at our European testing facility before reaching you.</p>
+        </div>
+        <div class="about-value-card" data-reveal data-delay="200">
+          <div class="about-value-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>Global Sourcing</h3>
+          <p>We travel the world to find the finest raw materials from Como to Bangalore, Brussels to Melbourne.</p>
+        </div>
+        <div class="about-value-card" data-reveal data-delay="300">
+          <div class="about-value-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M2.5 2v6h6M2.66 15.57a10 10 0 1 0 .57-8.38"/></svg>
+          </div>
+          <h3>Sustainability</h3>
+          <p>Committed to carbon-neutral shipping, recycled packaging, and supporting regenerative textile farming.</p>
+        </div>
+        <div class="about-value-card" data-reveal data-delay="400">
+          <div class="about-value-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Artisan Partnerships</h3>
+          <p>We work directly with weavers, dyers, and finishers who carry generational knowledge and skills.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section" id="process">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:var(--space-2xl)">
+        <p class="section-label" style="justify-content:center" data-reveal="fade">How We Work</p>
+        <h2 class="section-title" data-reveal>From farm to <span class="text-gold">fashion</span></h2>
+      </div>
+      <div class="process-steps">
+        <div class="process-step" data-reveal data-delay="100">
+          <span class="process-step-num">01</span>
+          <div class="process-step-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>Global Sourcing</h3>
+          <p>Our buyers travel to the world's finest growing regions to select raw materials at peak quality.</p>
+        </div>
+        <div class="process-step" data-reveal data-delay="200">
+          <span class="process-step-num">02</span>
+          <div class="process-step-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3>Mill Collaboration</h3>
+          <p>Working closely with heritage mills, we develop exclusive weave structures and finishes.</p>
+        </div>
+        <div class="process-step" data-reveal data-delay="300">
+          <span class="process-step-num">03</span>
+          <div class="process-step-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </div>
+          <h3>Quality Control</h3>
+          <p>Every bolt is inspected at our European QC facility for consistency, finish and defect-free clarity.</p>
+        </div>
+        <div class="process-step" data-reveal data-delay="400">
+          <span class="process-step-num">04</span>
+          <div class="process-step-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
+          <h3>Premium Delivery</h3>
+          <p>Carefully packaged in acid-free tissue with carbon-neutral shipping to your door, worldwide.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sustainability -->
+  <section class="section" style="background:var(--clr-bg-2);border-top:1px solid var(--clr-border)" id="sustainability">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4xl);align-items:center">
+        <div data-reveal="left">
+          <p class="section-label">Planet First</p>
+          <h2 class="section-title">Our <span class="text-gold">sustainability</span><br>promise</h2>
+          <div class="divider-gold" style="margin:var(--space-lg) 0"></div>
+          <p style="font-family:var(--font-serif);font-size:1.05rem;color:var(--clr-text-muted);line-height:1.75;margin-bottom:var(--space-lg)">
+            We believe beautiful textiles and a healthy planet are not mutually exclusive. Our 2030
+            commitment targets include: carbon-neutral shipping, 100% recycled packaging, and
+            partnering only with mills that use renewable energy.
+          </p>
+          <div style="display:flex;flex-direction:column;gap:var(--space-md)">
+            <div style="display:flex;align-items:center;gap:var(--space-md);padding:var(--space-md);background:var(--clr-surface);border:1px solid var(--clr-border);border-radius:var(--radius-md)">
+              <div style="width:40px;height:40px;background:rgba(122,155,124,0.15);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;color:var(--clr-sage);flex-shrink:0">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 8h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2v4l-4-4H9a1.994 1.994 0 0 1-1.414-.586m0 0L11 14h4a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2v4l.586-.586z"/></svg>
+              </div>
+              <div>
+                <p style="font-weight:600;font-size:0.9rem">GOTS Certified Organic Cotton</p>
+                <p style="font-size:0.8rem;color:var(--clr-text-muted)">All cotton products meet Global Organic Textile Standard</p>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:var(--space-md);padding:var(--space-md);background:var(--clr-surface);border:1px solid var(--clr-border);border-radius:var(--radius-md)">
+              <div style="width:40px;height:40px;background:rgba(122,155,124,0.15);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;color:var(--clr-sage);flex-shrink:0">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M2.5 2v6h6M2.66 15.57a10 10 0 1 0 .57-8.38"/></svg>
+              </div>
+              <div>
+                <p style="font-weight:600;font-size:0.9rem">Carbon-Neutral by 2028</p>
+                <p style="font-size:0.8rem;color:var(--clr-text-muted)">Offsetting all Scope 1, 2, and 3 emissions through reforestation</p>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:var(--space-md);padding:var(--space-md);background:var(--clr-surface);border:1px solid var(--clr-border);border-radius:var(--radius-md)">
+              <div style="width:40px;height:40px;background:rgba(122,155,124,0.15);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;color:var(--clr-sage);flex-shrink:0">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </div>
+              <div>
+                <p style="font-weight:600;font-size:0.9rem">Fair Trade Partnerships</p>
+                <p style="font-size:0.8rem;color:var(--clr-text-muted)">All partner mills pay fair wages and maintain safe conditions</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div data-reveal="right" data-delay="200">
+          <div style="position:relative;border-radius:var(--radius-xl);overflow:hidden;aspect-ratio:4/5">
+            <img src="assets/images/collection_summer.png" alt="Sustainable textiles" loading="lazy" style="width:100%;height:100%;object-fit:cover">
+            <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(15,15,19,0.7) 0%,transparent 50%)"></div>
+            <div style="position:absolute;bottom:var(--space-xl);left:var(--space-xl);right:var(--space-xl)">
+              <p style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;margin-bottom:var(--space-xs)">Naturally Beautiful</p>
+              <p style="font-size:0.85rem;color:var(--clr-text-muted)">Fabrics that are kind to the planet and gorgeous in design</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="section-sm">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item" data-reveal><div class="stat-number" data-counter="25" data-suffix="+">0+</div><div class="stat-label">Years of Excellence</div></div>
+        <div class="stat-item" data-reveal data-delay="200"><div class="stat-number" data-counter="47" data-suffix="">0</div><div class="stat-label">Partner Mills</div></div>
+        <div class="stat-item" data-reveal data-delay="300"><div class="stat-number" data-counter="500" data-suffix="+">0+</div><div class="stat-label">Fabric SKUs</div></div>
+        <div class="stat-item" data-reveal data-delay="400"><div class="stat-number" data-counter="12" data-suffix="">0</div><div class="stat-label">Source Countries</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-sm" style="background:var(--clr-bg-2);border-top:1px solid var(--clr-border)">
+    <div class="container">
+      <div class="newsletter-section" data-reveal="scale">
+        <p class="section-label" style="justify-content:center">Ready to Start?</p>
+        <h2 class="section-title" style="margin-bottom:var(--space-md)">Discover our collections</h2>
+        <p class="section-subtitle" style="margin:var(--space-md auto var(--space-2xl)">Find your perfect fabric from our curated range of premium textiles</p>
+        <div style="display:flex;gap:var(--space-md);justify-content:center;flex-wrap:wrap">
+          <a href="products.html" class="btn btn-primary btn-magnetic ripple-btn">Shop All Fabrics<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <a href="contact.html" class="btn btn-outline">Contact Our Team</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><div class="footer-brand-logo">Luxora</div><p class="footer-brand-desc">Premium textiles for designers, creators, and dreamers.</p><div class="footer-social"><a href="#" class="footer-social-link"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg></a></div></div>
+        <div><p class="footer-heading">Shop</p><ul class="footer-links"><li><a href="products.html" class="footer-link">All Fabrics</a></li><li><a href="collections.html" class="footer-link">Collections</a></li></ul></div>
+        <div><p class="footer-heading">Company</p><ul class="footer-links"><li><a href="about.html" class="footer-link">About Us</a></li><li><a href="contact.html" class="footer-link">Contact</a></li></ul></div>
+        <div><p class="footer-heading">Support</p><ul class="footer-links"><li><a href="#" class="footer-link">FAQ</a></li><li><a href="#" class="footer-link">Returns</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p class="footer-copyright">© 2026 Luxora Textiles.</p><div class="footer-legal"><a href="#">Privacy</a><a href="#">Terms</a></div></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/panels.js"></script>
+  <script src="js/api.js" type="module"></script>
+</body>
+</html>
