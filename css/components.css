@@ -765,3 +765,49 @@
 
   .section-header-row { flex-direction: column; align-items: flex-start; }
 }
+
+/* ─── Process Flow ─── */
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--sp-lg);
+}
+.process-step {
+  padding: var(--sp-md) 0;
+  border-top: 1.5px solid rgba(255,255,255,0.15);
+  transition: border-color 0.3s var(--ease);
+}
+.process-step:hover {
+  border-color: var(--gold-line);
+}
+.process-num {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  color: var(--gold-line);
+  display: block;
+  margin-bottom: var(--sp-sm);
+}
+.process-title {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--white);
+  margin-bottom: var(--sp-xs);
+}
+.process-desc {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.55);
+  line-height: 1.7;
+}
+
+@media (max-width: 1024px) {
+  .process-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 560px) {
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
