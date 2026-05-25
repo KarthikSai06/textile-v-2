@@ -1,0 +1,13 @@
+{
+  "name": "luxora-textiles",
+  "version": "1.0.0",
+  "description": "Luxora Textiles website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y vite",
+    "serve": "npx -y vite"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

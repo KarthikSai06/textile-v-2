@@ -3,331 +3,236 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Browse Luxora's premium textile collection — silk, linen, velvet, wool and cotton fabrics from around the world. Filter by type, price and more.">
-  <title>Products — Luxora Textiles</title>
+  <meta name="description" content="Tex Fine Imports Products — Browse our premium textiles: Silk, Linen, Velvet, Cotton, Wool and more. Trusted by global retailers.">
+  <title>Products — Tex Fine Imports</title>
   <link rel="stylesheet" href="css/main.css">
-  <link rel="stylesheet" href="css/animations.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/pages.css">
 </head>
-<body class="loading">
-
-  <div class="cursor-dot"></div>
-  <div class="cursor-ring"></div>
-  <div id="page-loader">
-    <p class="loader-logo">Luxora</p>
-    <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
-  </div>
+<body>
   <div id="toast-container"></div>
-  <div id="lightbox">
-    <img src="" alt="">
-    <button class="lightbox-close" style="position:absolute;top:2rem;right:2rem;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);color:white;font-size:1.4rem;display:flex;align-items:center;justify-content:center;cursor:none;">✕</button>
-  </div>
 
-  <!-- Navbar -->
+  <!-- NAVBAR -->
   <nav id="navbar">
-    <div class="container nav-inner">
-      <a href="index.html" class="nav-logo">Lux<span>ora</span></a>
-      <ul class="nav-links">
-        <li><a href="index.html"       class="nav-link">Home</a></li>
-        <li><a href="collections.html" class="nav-link">Collections</a></li>
-        <li><a href="products.html"    class="nav-link active">Products</a></li>
-        <li><a href="about.html"       class="nav-link">About</a></li>
-        <li><a href="contact.html"     class="nav-link">Contact</a></li>
-      </ul>
-      <div class="nav-actions">
-        <button class="nav-icon-btn">
-          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        </button>
-        <button class="nav-icon-btn" style="position:relative">
-          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-          <span class="nav-cart-count" style="display:none">0</span>
-        </button>
-        <button class="nav-hamburger" id="nav-hamburger"><span></span><span></span><span></span></button>
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-mark">TF</span>
+        <span class="logo-text">Tex Fine Imports</span>
+      </a>
+      <div class="nav-pill">
+        <a href="index.html"       class="nav-link">Home</a>
+        <a href="products.html"    class="nav-link active">Products</a>
+        <a href="collections.html" class="nav-link">Collections</a>
+        <a href="about.html"       class="nav-link">About</a>
+        <a href="contact.html"     class="nav-link">Contact</a>
       </div>
+      <a href="contact.html" class="btn-nav-cta">Enquire Now</a>
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </nav>
   <div class="nav-mobile-menu" id="nav-mobile-menu">
-    <a href="index.html" class="nav-mobile-link">Home</a>
+    <a href="index.html"       class="nav-mobile-link">Home</a>
+    <a href="products.html"    class="nav-mobile-link active">Products</a>
     <a href="collections.html" class="nav-mobile-link">Collections</a>
-    <a href="products.html" class="nav-mobile-link">Products</a>
-    <a href="about.html" class="nav-mobile-link">About</a>
-    <a href="contact.html" class="nav-mobile-link">Contact</a>
+    <a href="about.html"       class="nav-mobile-link">About</a>
+    <a href="contact.html"     class="nav-mobile-link">Contact</a>
+    <a href="contact.html" class="btn-nav-cta" style="margin-top:1.25rem;align-self:flex-start">Enquire Now</a>
   </div>
 
-  <!-- Quick View Modal -->
-  <div id="quick-view-modal">
-    <div class="modal-backdrop"></div>
-    <div class="modal-content">
-      <button class="modal-close" onclick="closeQuickView()">✕</button>
-      <div class="modal-img">
-        <img class="qv-image" src="" alt="">
-      </div>
-      <div class="modal-body">
-        <p class="qv-category product-info-category" style="font-size:0.7rem;font-weight:600;letter-spacing:0.25em;text-transform:uppercase;color:var(--clr-gold)"></p>
-        <h2 class="qv-name" style="font-family:var(--font-display);font-size:1.5rem;font-weight:700;line-height:1.2"></h2>
-        <p class="qv-price" style="font-family:var(--font-display);font-size:1.6rem;font-weight:800;color:var(--clr-text)"></p>
-        <p class="qv-desc" style="font-family:var(--font-serif);font-size:0.95rem;color:var(--clr-text-muted);line-height:1.7"></p>
-
-        <div>
-          <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--clr-text);margin-bottom:var(--space-sm)">Select Color</p>
-          <div class="color-swatches qv-swatches"></div>
-        </div>
-
-        <div>
-          <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--clr-text);margin-bottom:var(--space-sm)">Quantity (Meters)</p>
-          <div class="quantity-control">
-            <button class="qty-btn" id="qty-dec" onclick="changeQty(-1)">−</button>
-            <input class="qty-value" id="qty-value" type="number" value="1" min="1" max="50" readonly>
-            <button class="qty-btn" id="qty-inc" onclick="changeQty(1)">+</button>
-          </div>
-        </div>
-
-        <button class="btn btn-primary ripple-btn qv-add-cart" style="width:100%;justify-content:center">
-          Add to Cart
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Page Hero -->
+  <!-- PAGE HERO -->
   <section class="page-hero">
     <div class="page-hero-bg"></div>
-    <div class="container">
-      <nav class="breadcrumb" style="margin-bottom:var(--space-lg)">
-        <a href="index.html">Home</a>
-        <span class="breadcrumb-sep">›</span>
-        <span>Products</span>
-      </nav>
-      <p class="section-label" data-reveal="fade">Our Fabrics</p>
-      <h1 class="page-hero-title" data-reveal>
-        Premium <span class="shimmer-text">Textile</span><br>Collection
-      </h1>
-      <p class="section-subtitle" data-reveal data-delay="200">
-        Hand-selected from the world's finest mills. Filter, explore and find your perfect fabric.
-      </p>
+    <div class="container" style="position:relative;z-index:1">
+      <p class="tag-label page-hero-eyebrow" data-reveal="fade">Our Range</p>
+      <h1 class="page-hero-title" data-reveal>Premium Fabrics,<br>Crafted for the World.</h1>
+      <p class="page-hero-desc" data-reveal data-delay="150">Silk, Linen, Velvet, Cotton, Wool — every fibre sourced responsibly, every metre crafted with precision.</p>
     </div>
   </section>
 
-  <!-- Filter Bar -->
-  <section class="section-sm" style="padding-top:0">
+  <!-- PRODUCTS SECTION -->
+  <section class="section-ivory">
     <div class="container">
-      <div style="display:flex;align-items:center;gap:var(--space-md);margin-bottom:var(--space-xl);flex-wrap:wrap">
-        <div class="filter-bar">
-          <button class="filter-btn active" data-filter="All">All</button>
+      <!-- Filter Bar -->
+      <div style="margin-bottom:var(--sp-xl);display:flex;gap:var(--sp-sm);flex-wrap:wrap;align-items:center;justify-content:space-between;padding-bottom:var(--sp-lg);border-bottom:1px solid var(--linen)">
+        <div class="filter-bar" id="filter-bar">
+          <button class="filter-btn active" data-filter="all">All Fabrics</button>
           <button class="filter-btn" data-filter="Silk">Silk</button>
           <button class="filter-btn" data-filter="Linen">Linen</button>
           <button class="filter-btn" data-filter="Velvet">Velvet</button>
           <button class="filter-btn" data-filter="Cotton">Cotton</button>
           <button class="filter-btn" data-filter="Wool">Wool</button>
         </div>
-        <div class="search-box" style="margin-left:auto">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          <input type="text" id="products-search" placeholder="Search fabrics...">
-        </div>
-        <button class="btn btn-outline" id="filter-toggle" style="padding:10px 20px;display:none">Filters</button>
+        <p class="products-count" id="products-count">Showing 8 products</p>
       </div>
 
-      <!-- Main Products Layout -->
-      <div class="products-layout">
-        <!-- Sidebar -->
-        <aside class="sidebar-filters">
-          <div class="sidebar-section">
-            <p class="sidebar-title">Fabric Type</p>
-            <label class="sidebar-option"><input type="checkbox" data-cat-filter value="Silk"><span class="sidebar-option-label">Silk</span></label>
-            <label class="sidebar-option"><input type="checkbox" data-cat-filter value="Linen"><span class="sidebar-option-label">Linen</span></label>
-            <label class="sidebar-option"><input type="checkbox" data-cat-filter value="Velvet"><span class="sidebar-option-label">Velvet</span></label>
-            <label class="sidebar-option"><input type="checkbox" data-cat-filter value="Cotton"><span class="sidebar-option-label">Cotton</span></label>
-            <label class="sidebar-option"><input type="checkbox" data-cat-filter value="Wool"><span class="sidebar-option-label">Wool</span></label>
-          </div>
+      <!-- Grid -->
+      <div class="products-main-grid" id="products-grid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
 
-          <div class="sidebar-section">
-            <p class="sidebar-title">Price per Meter</p>
-            <div class="price-range">
-              <input type="range" class="price-slider" id="price-slider" min="1000" max="10000" value="10000">
-              <div class="price-labels">
-                <span>₹1,000</span>
-                <span id="price-max-label">₹10,000</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="sidebar-section">
-            <p class="sidebar-title">Origin</p>
-            <label class="sidebar-option"><input type="checkbox"><span class="sidebar-option-label">Italy</span></label>
-            <label class="sidebar-option"><input type="checkbox"><span class="sidebar-option-label">Belgium</span></label>
-            <label class="sidebar-option"><input type="checkbox"><span class="sidebar-option-label">India</span></label>
-            <label class="sidebar-option"><input type="checkbox"><span class="sidebar-option-label">Australia</span></label>
-          </div>
-
-          <div class="sidebar-section">
-            <p class="sidebar-title">Availability</p>
-            <label class="sidebar-option"><input type="checkbox"><span class="sidebar-option-label">In Stock</span></label>
-            <label class="sidebar-option"><input type="checkbox"><span class="sidebar-option-label">New Arrivals</span></label>
-            <label class="sidebar-option"><input type="checkbox"><span class="sidebar-option-label">On Sale</span></label>
-          </div>
-        </aside>
-
-        <!-- Products Area -->
+  <!-- CTA -->
+  <section class="section-sky">
+    <div class="container">
+      <div class="prefooter-cta" data-reveal="scale">
         <div>
-          <div class="products-toolbar">
-            <p class="products-count" id="products-count">Showing 6 of 6 products</p>
-            <div style="display:flex;align-items:center;gap:var(--space-md)">
-              <div class="products-sort">
-                <span>Sort by:</span>
-                <!-- Custom dark dropdown -->
-                <div class="custom-select-wrap" id="sort-dropdown-wrap">
-                  <button class="custom-select-btn" id="sort-select-btn" type="button">
-                    <span id="sort-selected-label">Featured</span>
-                    <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" id="sort-chevron"><polyline points="6 9 12 15 18 9"/></svg>
-                  </button>
-                  <ul class="custom-select-list" id="sort-select-list">
-                    <li class="custom-select-option active" data-value="default">Featured</li>
-                    <li class="custom-select-option" data-value="newest">Newest</li>
-                    <li class="custom-select-option" data-value="price-asc">Price: Low to High</li>
-                    <li class="custom-select-option" data-value="price-desc">Price: High to Low</li>
-                    <li class="custom-select-option" data-value="rating">Top Rated</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="view-toggle">
-                <button class="view-btn active" data-view="grid" title="Grid view">
-                  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                    <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>
-                  </svg>
-                </button>
-                <button class="view-btn" data-view="list" title="List view">
-                  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                    <line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/>
-                  </svg>
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <div class="products-main-grid" id="products-grid">
-            <!-- Populated by products.js -->
-          </div>
+          <p class="tag-label">Need Something Custom?</p>
+          <h2 class="headline-md" style="margin-bottom:0">Request a sample or discuss bulk requirements.</h2>
         </div>
+        <a href="contact.html" class="btn-pill btn-pill-dark" style="padding:16px 36px">Get in Touch</a>
       </div>
     </div>
   </section>
 
-  <!-- Newsletter Strip -->
-  <section class="section-sm" style="background:var(--clr-bg-2);border-top:1px solid var(--clr-border)">
-    <div class="container" style="text-align:center">
-      <h3 style="font-family:var(--font-display);font-size:1.6rem;margin-bottom:var(--space-sm)" data-reveal>Can't find what you're looking for?</h3>
-      <p style="color:var(--clr-text-muted);margin-bottom:var(--space-xl)" data-reveal data-delay="100">Our team can source custom fabrics for your specific needs</p>
-      <a href="contact.html" class="btn btn-primary btn-magnetic ripple-btn" data-reveal data-delay="200">
-        Request Custom Fabric
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M5 12h14M12 5l7 7-7 7"/>
-        </svg>
-      </a>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
+  <!-- FOOTER -->
+  <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div>
-          <div class="footer-brand-logo">Luxora</div>
-          <p class="footer-brand-desc">Premium textiles for designers, creators, and dreamers.</p>
-          <div class="footer-social">
-            <a href="#" class="footer-social-link"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg></a>
-            <a href="#" class="footer-social-link"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <div class="footer-col">
+          <div class="footer-logo">Tex Fine Imports</div>
+          <p class="footer-about">Premium textiles crafted in India, trusted by the world's leading retailers.</p>
+          <p class="footer-addr">📍 Surat, Gujarat, India — 395 003</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link">in</a>
+            <a href="#" class="social-link">ig</a>
+            <a href="#" class="social-link">wa</a>
           </div>
         </div>
-        <div>
-          <p class="footer-heading">Shop</p>
-          <ul class="footer-links">
-            <li><a href="products.html" class="footer-link">All Fabrics</a></li>
-            <li><a href="collections.html" class="footer-link">Collections</a></li>
+        <div class="footer-col">
+          <p class="footer-col-heading">Get in Touch</p>
+          <ul class="footer-nav">
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="products.html">Request a Sample</a></li>
+            <li><a href="contact.html">Bulk Enquiry</a></li>
           </ul>
         </div>
-        <div>
-          <p class="footer-heading">Company</p>
-          <ul class="footer-links">
-            <li><a href="about.html" class="footer-link">About Us</a></li>
-            <li><a href="contact.html" class="footer-link">Contact</a></li>
+        <div class="footer-col">
+          <p class="footer-col-heading">Explore</p>
+          <ul class="footer-nav">
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="about.html">About Us</a></li>
           </ul>
         </div>
-        <div>
-          <p class="footer-heading">Support</p>
-          <ul class="footer-links">
-            <li><a href="#" class="footer-link">Shipping Info</a></li>
-            <li><a href="#" class="footer-link">Returns</a></li>
-            <li><a href="#" class="footer-link">FAQ</a></li>
-          </ul>
+        <div class="footer-col">
+          <p class="footer-col-heading">Stay Updated</p>
+          <p class="footer-newsletter-desc">Get the latest collections and insights in your inbox.</p>
+          <form class="footer-form">
+            <input type="email" placeholder="Your email address" class="footer-input" aria-label="Email">
+            <button type="submit" class="footer-subscribe-btn">Subscribe →</button>
+          </form>
         </div>
       </div>
       <div class="footer-bottom">
-        <p class="footer-copyright">© 2026 Luxora Textiles. All rights reserved.</p>
-        <div class="footer-legal"><a href="#">Privacy</a><a href="#">Terms</a></div>
+        <p>© 2026 Tex Fine Imports. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
       </div>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
-  <script src="js/panels.js"></script>
-  <script src="js/products.js"></script>
-  <script src="js/api.js" type="module"></script>
   <script>
-    // Quantity control
-    function changeQty(delta) {
-      const input = document.getElementById('qty-value');
-      if (!input) return;
-      const newVal = Math.max(1, Math.min(50, parseInt(input.value) + delta));
-      input.value = newVal;
-    }
-    // Show filter toggle on small screens
-    if (window.innerWidth <= 1024) {
-      document.getElementById('filter-toggle').style.display = 'block';
+    // Navbar
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 40), { passive: true });
+    const hamburger = document.getElementById('nav-hamburger');
+    const mobileMenu = document.getElementById('nav-mobile-menu');
+    hamburger.addEventListener('click', () => { hamburger.classList.toggle('open'); mobileMenu.classList.toggle('open'); });
+
+    // Reveal
+    const observer = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('revealed'); observer.unobserve(e.target); } }), { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+    document.querySelectorAll('[data-reveal]').forEach(el => observer.observe(el));
+
+    // Products Data
+    const products = [
+      { id:1, name:'Ivory Silk Charmeuse',  category:'Silk',   price:4800, oldPrice:6000, image:'assets/images/fabric_silk.png',   badges:['New'],     desc:'Exquisitely smooth charmeuse silk with a luminous satin finish. Perfect for luxury apparel and home textiles.', rating:5, reviews:48 },
+      { id:2, name:'Natural Linen Weave',   category:'Linen',  price:2400, oldPrice:null, image:'assets/images/fabric_linen.png',  badges:['Organic'], desc:'Breathable European flax linen with artisanal texture and natural warmth.', rating:4, reviews:36 },
+      { id:3, name:'Emerald Velvet Crush',  category:'Velvet', price:6200, oldPrice:null, image:'assets/images/fabric_velvet.png', badges:['Premium'], desc:'Rich 500gsm Italian velvet with deep lustrous pile. Ideal for upholstery and soft furnishings.', rating:5, reviews:29 },
+      { id:4, name:'Cloud Cotton Muslin',   category:'Cotton', price:1800, oldPrice:2200, image:'assets/images/fabric_cotton.png', badges:['Sale'],    desc:'Ultra-soft GOTS certified organic cotton muslin. Lightweight and breathable for all seasons.', rating:4, reviews:72 },
+      { id:5, name:'Summer Linen Blend',    category:'Linen',  price:2900, oldPrice:null, image:'assets/images/collection_summer.png', badges:['New'], desc:'A perfect summer linen-cotton blend with a relaxed natural texture and easy drape.', rating:4, reviews:21 },
+      { id:6, name:'Winter Merino Twill',   category:'Wool',   price:5500, oldPrice:null, image:'assets/images/collection_winter.png', badges:['Premium'], desc:'Fine merino wool twill with exceptional warmth and softness for cold-season collections.', rating:5, reviews:33 },
+      { id:7, name:'Rose Gold Silk Dupion', category:'Silk',   price:5200, oldPrice:6400, image:'assets/images/fabric_silk.png',   badges:['Sale'],    desc:'Shimmering dupion silk with a distinctive slub texture and iridescent rose-gold sheen.', rating:5, reviews:17 },
+      { id:8, name:'Stone Washed Linen',    category:'Linen',  price:3100, oldPrice:null, image:'assets/images/fabric_linen.png',  badges:['Organic'], desc:'Pre-washed Belgian linen with a relaxed, lived-in feel and superior durability.', rating:4, reviews:44 },
+    ];
+
+    let activeFilter = 'all';
+
+    function renderProducts(filter) {
+      const grid = document.getElementById('products-grid');
+      const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
+      document.getElementById('products-count').textContent = `Showing ${filtered.length} product${filtered.length !== 1 ? 's' : ''}`;
+
+      grid.innerHTML = filtered.map(p => {
+        const stars = Array.from({length:5}, (_,i) =>
+          `<svg width="12" height="12" fill="${i < p.rating ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`
+        ).join('');
+        const badgeHtml = p.badges.map(b => `<span class="badge ${b === 'Sale' ? 'badge-red' : b === 'Organic' ? 'badge-warm' : 'badge-dark'}">${b}</span>`).join('');
+        const priceHtml = p.oldPrice
+          ? `<span class="old-price">₹${p.oldPrice.toLocaleString('en-IN')}</span> ₹${p.price.toLocaleString('en-IN')}`
+          : `₹${p.price.toLocaleString('en-IN')}`;
+
+        return `
+        <div class="product-card" data-id="${p.id}">
+          <div class="product-card-image">
+            <img src="${p.image}" alt="${p.name}" loading="lazy">
+            <div class="product-card-overlay">
+              <div class="product-card-actions">
+                <button class="product-card-quick-view" data-action="enquire" data-id="${p.id}">Enquire Now</button>
+                <button class="product-card-wishlist" data-action="sample" data-id="${p.id}" title="Request Sample">
+                  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card-badges">${badgeHtml}</div>
+          </div>
+          <div class="product-card-body">
+            <p class="product-card-category">${p.category}</p>
+            <h3 class="product-card-title"><a href="product-detail.html?id=${p.id}">${p.name}</a></h3>
+            <p class="product-card-desc">${p.desc}</p>
+            <div class="product-card-footer">
+              <div class="product-card-price">${priceHtml}<span style="font-size:.7rem;font-weight:400;color:var(--text-muted)">/mtr</span></div>
+              <div class="product-card-rating" style="gap:2px">${stars}</div>
+            </div>
+          </div>
+        </div>`;
+      }).join('');
     }
 
-    // ── Custom Sort Dropdown ──
-    const sortBtn    = document.getElementById('sort-select-btn');
-    const sortList   = document.getElementById('sort-select-list');
-    const sortLabel  = document.getElementById('sort-selected-label');
-    const sortChevron = document.getElementById('sort-chevron');
-
-    function openSortDropdown() {
-      sortList.classList.add('open');
-      sortChevron.style.transform = 'rotate(180deg)';
-    }
-    function closeSortDropdown() {
-      sortList.classList.remove('open');
-      sortChevron.style.transform = 'rotate(0deg)';
-    }
-
-    sortBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      sortList.classList.contains('open') ? closeSortDropdown() : openSortDropdown();
+    // Filters
+    document.getElementById('filter-bar').addEventListener('click', e => {
+      const btn = e.target.closest('.filter-btn');
+      if (!btn) return;
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeFilter = btn.dataset.filter;
+      renderProducts(activeFilter);
     });
 
-    sortList.querySelectorAll('.custom-select-option').forEach(opt => {
-      opt.addEventListener('click', () => {
-        const val = opt.getAttribute('data-value');
-        sortLabel.textContent = opt.textContent;
-        sortList.querySelectorAll('.custom-select-option').forEach(o => o.classList.remove('active'));
-        opt.classList.add('active');
-        closeSortDropdown();
-        // Trigger sort in products.js
-        if (val === 'price-asc')  window._luxSortProducts && window._luxSortProducts('price-asc');
-        else if (val === 'price-desc') window._luxSortProducts && window._luxSortProducts('price-desc');
-        else if (val === 'rating')     window._luxSortProducts && window._luxSortProducts('rating');
-        else if (val === 'newest')     window._luxSortProducts && window._luxSortProducts('newest');
-        else                           window._luxSortProducts && window._luxSortProducts('default');
+    // URL param filter
+    const urlCat = new URLSearchParams(location.search).get('cat');
+    if (urlCat) {
+      activeFilter = urlCat;
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.filter === urlCat);
       });
-    });
+    }
 
-    // Close when clicking outside
-    document.addEventListener('click', (e) => {
-      if (!document.getElementById('sort-dropdown-wrap').contains(e.target)) {
-        closeSortDropdown();
-      }
-    });
+    renderProducts(activeFilter);
+
+    // Toast helper
+    function showToast(title, msg) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = 'toast';
+      toast.innerHTML = `<div><p style="font-weight:600;font-size:.875rem;margin-bottom:2px">${title}</p><p style="font-size:.75rem;opacity:.65">${msg}</p></div>`;
+      container.appendChild(toast);
+      setTimeout(() => { toast.classList.add('removing'); setTimeout(() => toast.remove(), 350); }, 3200);
+    }
   </script>
 </body>
 </html>

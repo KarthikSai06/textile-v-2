@@ -1,546 +1,442 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Luxora Textiles â€” Premium fabrics crafted for discerning designers. Shop our curated collection of silk, linen, velvet, wool and cotton textiles.">
-  <meta property="og:title" content="Luxora Textiles â€” Premium Fabrics">
-  <meta property="og:description" content="Where luxury meets craftsmanship. Explore our world-class textile collections.">
-  <title>Luxora Textiles â€” Premium Fabrics & Craftsmanship</title>
+  <meta name="description" content="Tex Fine Imports — Premium textiles crafted in India and trusted by the world's leading retailers. Silk, Linen, Velvet, Cotton &amp; more.">
+  <meta property="og:title" content="Tex Fine Imports — Crafted in India. Trusted Worldwide.">
+  <meta property="og:description" content="Over two decades of premium textile expertise. Supplying top retailers across 40+ countries.">
+  <title>Tex Fine Imports — Crafted in India. Trusted Worldwide.</title>
 
   <link rel="stylesheet" href="css/main.css">
-  <link rel="stylesheet" href="css/animations.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/pages.css">
 </head>
-<body class="loading">
-
-  <!-- Custom Cursor -->
-  <div class="cursor-dot" id="cursor-dot"></div>
-  <div class="cursor-ring" id="cursor-ring"></div>
-
-  <!-- Page Loader -->
-  <div id="page-loader">
-    <p class="loader-logo">Luxora</p>
-    <div class="loader-bar-wrap">
-      <div class="loader-bar"></div>
-    </div>
-  </div>
+<body>
 
   <!-- Toast Container -->
   <div id="toast-container"></div>
 
-  <!-- Lightbox -->
-  <div id="lightbox">
-    <img src="" alt="Fabric preview">
-    <button class="lightbox-close" style="position:absolute;top:2rem;right:2rem;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);color:white;font-size:1.4rem;display:flex;align-items:center;justify-content:center;cursor:none;transition:background 0.2s;">âœ•</button>
-  </div>
-
-  <!-- Navbar -->
+  <!-- ══════════════ NAVBAR ══════════════ -->
   <nav id="navbar">
-    <div class="container nav-inner">
-      <a href="index.html" class="nav-logo">Lux<span>ora</span></a>
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-mark">TF</span>
+        <span class="logo-text">Tex Fine Imports</span>
+      </a>
 
-      <ul class="nav-links">
-        <li><a href="index.html"       class="nav-link">Home</a></li>
-        <li><a href="collections.html" class="nav-link">Collections</a></li>
-        <li><a href="products.html"    class="nav-link">Products</a></li>
-        <li><a href="about.html"       class="nav-link">About</a></li>
-        <li><a href="contact.html"     class="nav-link">Contact</a></li>
-      </ul>
-
-      <div class="nav-actions">
-        <button class="nav-icon-btn" title="Search" id="search-icon">
-          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
-          </svg>
-        </button>
-        <button class="nav-icon-btn" title="Wishlist">
-          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
-          </svg>
-        </button>
-        <button class="nav-icon-btn" title="Cart" style="position:relative">
-          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/>
-          </svg>
-          <span class="nav-cart-count" style="display:none">0</span>
-        </button>
-
-        <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu">
-          <span></span><span></span><span></span>
-        </button>
+      <div class="nav-pill">
+        <a href="index.html"       class="nav-link active">Home</a>
+        <a href="products.html"    class="nav-link">Products</a>
+        <a href="collections.html" class="nav-link">Collections</a>
+        <a href="about.html"       class="nav-link">About</a>
+        <a href="contact.html"     class="nav-link">Contact</a>
       </div>
+
+      <a href="contact.html" class="btn-nav-cta">Enquire Now</a>
+
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </nav>
 
   <!-- Mobile Menu -->
   <div class="nav-mobile-menu" id="nav-mobile-menu">
     <a href="index.html"       class="nav-mobile-link">Home</a>
-    <a href="collections.html" class="nav-mobile-link">Collections</a>
     <a href="products.html"    class="nav-mobile-link">Products</a>
+    <a href="collections.html" class="nav-mobile-link">Collections</a>
     <a href="about.html"       class="nav-mobile-link">About</a>
     <a href="contact.html"     class="nav-mobile-link">Contact</a>
+    <a href="contact.html" class="btn-nav-cta" style="margin-top:1.25rem;align-self:flex-start">Enquire Now</a>
   </div>
 
-  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• HERO â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+  <!-- ══════════════ HERO ══════════════ -->
   <section class="hero" id="hero">
-    <div class="hero-bg">
-      <img src="assets/images/hero_textile.png" alt="Luxury textile background" id="hero-bg-img">
-      <div class="hero-bg-overlay"></div>
+    <div class="hero-img-wrap">
+      <img src="assets/images/hero_textile.png" alt="Premium textile fabrics — Tex Fine Imports" class="hero-img" id="hero-img">
+      <div class="hero-overlay"></div>
     </div>
 
-    <!-- Ambient Orbs -->
-    <div class="hero-orbs">
-      <div class="orb orb-1" style="top:15%;left:60%"></div>
-      <div class="orb orb-2" style="top:55%;left:10%"></div>
-      <div class="orb orb-3" style="top:30%;right:15%"></div>
-    </div>
+    <div class="hero-content-wrap">
+      <p class="hero-badge">Est. 2001 &nbsp;·&nbsp; Surat, India</p>
 
-    <div class="container">
-      <div class="hero-content">
-        <div class="hero-eyebrow">
-          <span class="hero-eyebrow-line"></span>
-          New Collection 2026
-        </div>
+      <h1 class="hero-title">
+        Crafted in India.<br>
+        <em>Trusted Worldwide.</em>
+      </h1>
 
-        <h1 class="hero-title">
-          Fabric that tells<br>
-          <span class="italic shimmer-text">your story</span>
-        </h1>
+      <p class="hero-subtitle">
+        Generations of textile expertise trusted by the world's leading retailers and home brands.
+      </p>
 
-        <p class="hero-subtitle">
-          Discover exceptional textiles woven with generations of craftsmanship.
-          From luminous silks to sumptuous velvets â€” every thread matters.
-        </p>
+      <div class="hero-actions">
+        <a href="products.html" class="btn-pill btn-pill-light">Explore Products</a>
+        <a href="contact.html"  class="btn-pill" style="color:rgba(255,255,255,0.75);border:1.5px solid rgba(255,255,255,0.3);background:transparent;">Get a Sample</a>
+      </div>
 
-        <div class="hero-actions">
-          <a href="collections.html" class="btn btn-primary btn-magnetic ripple-btn">
-            Explore Collections
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M5 12h14M12 5l7 7-7 7"/>
-            </svg>
-          </a>
-          <a href="about.html" class="btn btn-ghost">
-            Our Story
-          </a>
+      <div class="hero-partners">
+        <span class="partner-label">Trusted by</span>
+        <div class="partner-logos">
+          <span class="partner-name">Target</span>
+          <span class="partner-sep">·</span>
+          <span class="partner-name">Amazon</span>
+          <span class="partner-sep">·</span>
+          <span class="partner-name">M&amp;S</span>
+          <span class="partner-sep">·</span>
+          <span class="partner-name">IKEA</span>
+          <span class="partner-sep">·</span>
+          <span class="partner-name">Walmart</span>
         </div>
       </div>
     </div>
 
-    <div class="hero-scroll-indicator">
-      <div class="scroll-line"></div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-bar"></div>
       <span>Scroll</span>
     </div>
   </section>
 
-  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• MARQUEE â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-  <div class="marquee-section">
-    <div class="marquee-track">
-      <div class="marquee-item"><span class="marquee-dot"></span> Premium Silk</div>
-      <div class="marquee-item"><span class="marquee-dot"></span> European Linen</div>
-      <div class="marquee-item"><span class="marquee-dot"></span> Italian Velvet</div>
-      <div class="marquee-item"><span class="marquee-dot"></span> Merino Wool</div>
-      <div class="marquee-item"><span class="marquee-dot"></span> Organic Cotton</div>
-      <div class="marquee-item"><span class="marquee-dot"></span> Luxury Cashmere</div>
-      <div class="marquee-item"><span class="marquee-dot"></span> Handwoven Tweed</div>
-      <div class="marquee-item"><span class="marquee-dot"></span> Sustainable Fabrics</div>
-      <!-- Duplicate for seamless loop -->
-      <div class="marquee-item"><span class="marquee-dot"></span> Premium Silk</div>
-      <div class="marquee-item"><span class="marquee-dot"></span> European Linen</div>
-      <div class="marquee-item"><span class="marquee-dot"></span> Italian Velvet</div>
-      <div class="marquee-item"><span class="marquee-dot"></span> Merino Wool</div>
-      <div class="marquee-item"><span class="marquee-dot"></span> Organic Cotton</div>
-      <div class="marquee-item"><span class="marquee-dot"></span> Luxury Cashmere</div>
-      <div class="marquee-item"><span class="marquee-dot"></span> Handwoven Tweed</div>
-      <div class="marquee-item"><span class="marquee-dot"></span> Sustainable Fabrics</div>
-    </div>
-  </div>
+  <!-- ══════════════ VALUE PROPS ══════════════ -->
+  <section class="section-ivory">
+    <div class="container text-center">
+      <h2 class="headline-lg" style="max-width:760px;margin:0 auto var(--sp-3xl)">
+        The everyday textiles you trust most?<br>We're proud to have a hand in them.
+      </h2>
 
-  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• FEATURED PRODUCTS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-  <section class="section">
-    <div class="container">
-      <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:var(--space-2xl);flex-wrap:wrap;gap:var(--space-lg)">
-        <div>
-          <p class="section-label" data-reveal="fade">Featured Collection</p>
-          <h2 class="section-title" data-reveal>
-            Crafted for the<br><span class="text-gold font-serif" style="font-style:italic">discerning eye</span>
-          </h2>
-        </div>
-        <a href="products.html" class="btn btn-outline" data-reveal="right">
-          View All Products
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
-            <path d="M5 12h14M12 5l7 7-7 7"/>
-          </svg>
-        </a>
-      </div>
-
-      <div class="products-grid stagger-children" id="home-products-grid">
-        <!-- Populated by JS -->
-      </div>
-    </div>
-  </section>
-
-  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• STATS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-  <section class="section-sm" style="background:var(--clr-bg-2);border-top:1px solid var(--clr-border);border-bottom:1px solid var(--clr-border)">
-    <div class="container">
-      <div class="stats-grid">
-        <div class="stat-item" data-reveal>
-          <div class="stat-number" data-counter="25" data-suffix="+">0+</div>
-          <div class="stat-label">Years of Excellence</div>
-        </div>
-        <div class="stat-item" data-reveal data-delay="200">
-          <div class="stat-number" data-counter="500" data-suffix="+">0+</div>
-          <div class="stat-label">Premium Fabrics</div>
-        </div>
-        <div class="stat-item" data-reveal data-delay="300">
-          <div class="stat-number" data-counter="120" data-suffix="+">0+</div>
-          <div class="stat-label">Happy Clients</div>
-        </div>
-        <div class="stat-item" data-reveal data-delay="400">
-          <div class="stat-number" data-counter="18" data-suffix="">0</div>
-          <div class="stat-label">Countries Shipped</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• BRAND STORY â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-  <section class="section">
-    <div class="container">
-      <div class="brand-story">
-        <div class="brand-story-image" data-reveal="left">
-          <img src="assets/images/about_workshop.png" alt="Artisan workshop" loading="lazy" data-parallax="0.15">
-          <div class="brand-story-frame"></div>
-          <div class="brand-story-badge">
-            <div class="number">25</div>
-            <div class="label">Years of<br>Craft</div>
-          </div>
-        </div>
-
-        <div data-reveal="right" data-delay="200">
-          <p class="section-label">Our Story</p>
-          <h2 class="section-title">
-            Where tradition<br>meets <span class="shimmer-text">innovation</span>
-          </h2>
-          <div class="divider-gold" style="margin:var(--space-lg) 0"></div>
-
-          <p style="font-family:var(--font-serif);font-size:1.1rem;color:var(--clr-text-muted);line-height:1.75;margin-bottom:var(--space-lg)">
-            Founded in 1999, Luxora began as a small atelier in the textile heartlands of Italy.
-            Today, we source the world's finest raw materials â€” from Bergamo silk farms to
-            Belgian linen mills â€” bringing unparalleled quality to designers and homes globally.
-          </p>
-
-          <p style="font-family:var(--font-serif);font-size:1.05rem;color:var(--clr-text-muted);line-height:1.75;margin-bottom:var(--space-2xl)">
-            Every fabric tells a story of meticulous craftsmanship, sustainable sourcing,
-            and an unwavering commitment to excellence that defines every thread we offer.
-          </p>
-
-          <div style="display:flex;gap:var(--space-xl);margin-bottom:var(--space-2xl)">
-            <div>
-              <p style="font-family:var(--font-display);font-size:1.8rem;font-weight:800;color:var(--clr-gold)">100%</p>
-              <p style="font-size:0.8rem;color:var(--clr-text-muted);letter-spacing:0.1em">Sustainably Sourced</p>
-            </div>
-            <div style="width:1px;background:var(--clr-border)"></div>
-            <div>
-              <p style="font-family:var(--font-display);font-size:1.8rem;font-weight:800;color:var(--clr-gold)">500+</p>
-              <p style="font-size:0.8rem;color:var(--clr-text-muted);letter-spacing:0.1em">Unique Fabrics</p>
-            </div>
-            <div style="width:1px;background:var(--clr-border)"></div>
-            <div>
-              <p style="font-family:var(--font-display);font-size:1.8rem;font-weight:800;color:var(--clr-gold)">18</p>
-              <p style="font-size:0.8rem;color:var(--clr-text-muted);letter-spacing:0.1em">Countries Reached</p>
-            </div>
-          </div>
-
-          <a href="about.html" class="btn btn-primary btn-magnetic ripple-btn">
-            Read Our Story
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M5 12h14M12 5l7 7-7 7"/>
+      <div class="value-grid">
+        <div class="value-card" data-reveal>
+          <div class="value-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+              <circle cx="24" cy="24" r="18"/>
+              <path d="M14 24c2-10 6-14 10-14s8 4 10 14-4 14-10 14-12-4-10-14z"/>
+              <line x1="24" y1="6" x2="24" y2="42"/>
+              <ellipse cx="24" cy="24" rx="18" ry="10"/>
             </svg>
-          </a>
+          </div>
+          <h3 class="value-title">Commitment to Sustainability</h3>
+          <p class="value-desc">From GOTS-certified cotton to solar-powered facilities, every step is designed for a better planet and a better tomorrow.</p>
+        </div>
+
+        <div class="value-card" data-reveal data-delay="100">
+          <div class="value-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M8 40V20l16-12 16 12v20H28V30h-8v10H8z"/>
+              <rect x="20" y="30" width="8" height="10"/>
+              <line x1="4" y1="20" x2="24" y2="6"/>
+              <line x1="44" y1="20" x2="24" y2="6"/>
+            </svg>
+          </div>
+          <h3 class="value-title">Premium Textile Manufacturing</h3>
+          <p class="value-desc">Over two decades of craftsmanship with an unwavering focus on quality, consistency, and innovation in every product we make.</p>
+        </div>
+
+        <div class="value-card" data-reveal data-delay="200">
+          <div class="value-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+              <circle cx="24" cy="24" r="18"/>
+              <path d="M6 24h36M24 6a28 28 0 0 1 0 36M24 6a28 28 0 0 0 0 36"/>
+            </svg>
+          </div>
+          <h3 class="value-title">Trusted by Global Retailers</h3>
+          <p class="value-desc">Supplying top-tier retailers and home brands across 40+ countries with premium, compliant textiles that meet every standard.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• COLLECTIONS PREVIEW â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-  <section class="section" style="background:var(--clr-bg-2)">
+  <!-- ══════════════ HERITAGE ══════════════ -->
+  <section class="section-sky" id="about">
     <div class="container">
-      <div style="text-align:center;margin-bottom:var(--space-2xl)">
-        <p class="section-label" style="justify-content:center" data-reveal="fade">Curated Collections</p>
-        <h2 class="section-title" data-reveal>Season's finest <span class="text-gold">selections</span></h2>
-      </div>
-
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-lg)">
-        <div class="collection-card" data-reveal="left">
-          <img src="assets/images/collection_summer.png" alt="Summer Collection" loading="lazy">
-          <div class="collection-card-info">
-            <p class="section-label" style="margin-bottom:var(--space-xs)">Summer 2026</p>
-            <h3 class="collection-name">Sun & Sand</h3>
-            <p class="collection-count">42 Fabrics</p>
-            <a href="collections.html" class="btn btn-outline" style="padding:10px 24px">Shop Now</a>
-          </div>
+      <div class="heritage-grid">
+        <div class="heritage-image" data-reveal="left">
+          <img src="assets/images/about_workshop.png" alt="Tex Fine Imports weaving workshop" loading="lazy">
         </div>
-        <div class="collection-card" data-reveal="right">
-          <img src="assets/images/collection_winter.png" alt="Winter Collection" loading="lazy">
-          <div class="collection-card-info">
-            <p class="section-label" style="margin-bottom:var(--space-xs)">Winter 2025</p>
-            <h3 class="collection-name">Velvet Nights</h3>
-            <p class="collection-count">38 Fabrics</p>
-            <a href="collections.html" class="btn btn-outline" style="padding:10px 24px">Shop Now</a>
+        <div class="heritage-card-wrap" data-reveal="right" data-delay="150">
+          <div class="heritage-card">
+            <p class="tag-label">Our Heritage</p>
+            <h2 class="headline-md">Weaving excellence for homes around the world — backed by generations of expertise.</h2>
+            <div class="divider-thin"></div>
+            <p class="body-serif">Founded in 2001, Tex Fine Imports has grown from a small Surat atelier into one of India's most trusted premium textile exporters. We source the world's finest raw materials and combine them with time-tested craft to create fabrics that define quality in millions of homes worldwide.</p>
+            <a href="about.html" class="link-arrow">Discover our story →</a>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• TESTIMONIALS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-  <section class="section">
+  <!-- ══════════════ PRODUCTS GRID ══════════════ -->
+  <section class="section-ivory" id="products">
     <div class="container">
-      <div style="text-align:center;margin-bottom:var(--space-2xl)">
-        <p class="section-label" style="justify-content:center" data-reveal="fade">Client Love</p>
-        <h2 class="section-title" data-reveal>What our clients <span class="text-gold">say</span></h2>
+      <div class="section-header-row">
+        <div>
+          <p class="tag-label">What We Make</p>
+          <h2 class="headline-md">Products We Craft</h2>
+        </div>
+        <a href="products.html" class="link-arrow">View all products →</a>
       </div>
 
-      <div class="testimonials-grid">
-        <div class="testimonial-card" data-reveal data-delay="100">
-          <div class="testimonial-stars">
-            â˜…â˜…â˜…â˜…â˜…
-          </div>
-          <p class="testimonial-text">
-            "The Ivory Silk Charmeuse is absolutely breathtaking. The quality surpassed
-            every expectation â€” it drapes like a dream and the lustre is incomparable."
-          </p>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">A</div>
-            <div>
-              <p class="testimonial-name">Aanya Sharma</p>
-              <p class="testimonial-role">Fashion Designer, Mumbai</p>
-            </div>
-          </div>
+      <div class="craft-grid">
+        <!-- Tall left card -->
+        <div class="craft-card craft-card--tall" data-reveal>
+          <img src="assets/images/fabric_silk.png" alt="Premium Silk Fabrics" loading="lazy">
+          <div class="craft-card-label">Premium Silk</div>
         </div>
 
-        <div class="testimonial-card" data-reveal data-delay="200">
-          <div class="testimonial-stars">â˜…â˜…â˜…â˜…â˜…</div>
-          <p class="testimonial-text">
-            "I've sourced from mills around the world, but Luxora's Belgian linen is
-            simply unmatched. The texture, the weight, the finish â€” perfection."
-          </p>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">R</div>
-            <div>
-              <p class="testimonial-name">Rajan Mehta</p>
-              <p class="testimonial-role">Interior Designer, Delhi</p>
-            </div>
-          </div>
+        <!-- 2×2 right grid -->
+        <div class="craft-card" data-reveal data-delay="80">
+          <img src="assets/images/fabric_linen.png" alt="European Linen" loading="lazy">
+          <div class="craft-card-label">European Linen</div>
+        </div>
+        <div class="craft-card" data-reveal data-delay="160">
+          <img src="assets/images/fabric_velvet.png" alt="Italian Velvet" loading="lazy">
+          <div class="craft-card-label">Italian Velvet</div>
+        </div>
+        <div class="craft-card" data-reveal data-delay="200">
+          <img src="assets/images/fabric_cotton.png" alt="Organic Cotton" loading="lazy">
+          <div class="craft-card-label">Organic Cotton</div>
         </div>
 
-        <div class="testimonial-card" data-reveal data-delay="300">
-          <div class="testimonial-stars">â˜…â˜…â˜…â˜…â˜…</div>
-          <p class="testimonial-text">
-            "Luxora understands what premium truly means. The Emerald Velvet transformed
-            my entire collection. My clients are obsessed."
-          </p>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">P</div>
-            <div>
-              <p class="testimonial-name">Priya Nair</p>
-              <p class="testimonial-role">Haute Couture Studio, Bangalore</p>
-            </div>
-          </div>
+        <!-- Tall right card -->
+        <div class="craft-card craft-card--tall" data-reveal data-delay="100">
+          <img src="assets/images/collection_summer.png" alt="Summer Weaves Collection" loading="lazy">
+          <div class="craft-card-label">Summer Weaves</div>
+        </div>
+
+        <div class="craft-card" data-reveal data-delay="250">
+          <img src="assets/images/collection_winter.png" alt="Winter Merino Collection" loading="lazy">
+          <div class="craft-card-label">Merino Wool</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• NEWSLETTER â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-  <section class="section-sm">
+  <!-- ══════════════ SUSTAINABILITY ══════════════ -->
+  <section class="section-sustain" id="sustainability">
+    <div class="sustain-overlay"></div>
+    <div class="container sustain-inner">
+      <div class="sustain-header" data-reveal="fade">
+        <p class="tag-label tag-light">Our Commitment</p>
+        <h2 class="headline-md headline-light">Built on the best sustainability measures and frameworks.</h2>
+      </div>
+
+      <div class="sustain-pillars">
+        <div class="sustain-pillar" data-reveal data-delay="0">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+              <circle cx="16" cy="12" r="6"/>
+              <path d="M4 28c0-6.6 5.4-12 12-12s12 5.4 12 12"/>
+              <line x1="16" y1="24" x2="16" y2="28"/>
+            </svg>
+          </div>
+          <h3 class="pillar-title">Ethical Production</h3>
+          <p class="pillar-desc">Fair wages, safe workplaces, and equal opportunity for our 2,000+ artisans and skilled workers across all facilities.</p>
+          <a href="about.html" class="pillar-link">Learn more</a>
+        </div>
+
+        <div class="sustain-pillar" data-reveal data-delay="100">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+              <rect x="4" y="4" width="24" height="24" rx="3"/>
+              <path d="M10 16l4 4 8-8"/>
+            </svg>
+          </div>
+          <h3 class="pillar-title">Global Certifications</h3>
+          <p class="pillar-desc">OEKO-TEX®, GOTS, SA8000, and ISO 9001 certified — meeting the world's toughest compliance and quality standards.</p>
+          <a href="about.html" class="pillar-link">Learn more</a>
+        </div>
+
+        <div class="sustain-pillar" data-reveal data-delay="200">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+              <circle cx="16" cy="16" r="12"/>
+              <path d="M8 20c1-6 4-9 8-9s7 3 8 9"/>
+              <line x1="16" y1="4" x2="16" y2="8"/>
+              <line x1="16" y1="24" x2="16" y2="28"/>
+            </svg>
+          </div>
+          <h3 class="pillar-title">Renewable Energy</h3>
+          <p class="pillar-desc">40% of our manufacturing is powered by solar and wind, with a clear roadmap to reach 100% renewable by 2030.</p>
+          <a href="about.html" class="pillar-link">Learn more</a>
+        </div>
+
+        <div class="sustain-pillar" data-reveal data-delay="300">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M8 16l4 4 12-12"/>
+              <circle cx="16" cy="16" r="12"/>
+            </svg>
+          </div>
+          <h3 class="pillar-title">Product Safety</h3>
+          <p class="pillar-desc">Rigorous multi-stage testing ensures every textile we ship is safe, compliant, and ready for any global market.</p>
+          <a href="about.html" class="pillar-link">Learn more</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ CLIENT LOGOS ══════════════ -->
+  <section class="section-slate">
+    <div class="container text-center">
+      <p class="tag-label tag-light-muted" style="justify-content:center;margin-bottom:var(--sp-md)">Our Partners</p>
+      <h2 class="headline-md headline-light" style="margin-bottom:var(--sp-3xl)">Brands who trust our craft</h2>
+      <div class="clients-grid">
+        <div class="client-logo">Target</div>
+        <div class="client-logo">Amazon</div>
+        <div class="client-logo">M&amp;S</div>
+        <div class="client-logo">IKEA</div>
+        <div class="client-logo">Walmart</div>
+        <div class="client-logo">H&amp;M Home</div>
+        <div class="client-logo">Next</div>
+        <div class="client-logo">Zara Home</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ STATS ══════════════ -->
+  <section class="section-linen">
     <div class="container">
-      <div class="newsletter-section" data-reveal="scale">
-        <p class="section-label" style="justify-content:center">Stay Connected</p>
-        <h2 class="section-title" style="margin-bottom:var(--space-md)">
-          Join the Luxora circle
-        </h2>
-        <p class="section-subtitle" style="margin:var(--space-md auto var(--space-2xl)">
-          Get early access to new collections, exclusive offers, and fabric inspiration
-          delivered straight to your inbox.
-        </p>
-        <form id="newsletter-form" class="newsletter-form" style="margin:0 auto;justify-content:center">
-          <input
-            type="email"
-            class="newsletter-input"
-            placeholder="Your email address"
-            required
-            aria-label="Email address"
-            id="newsletter-email">
-          <button type="submit" class="btn btn-primary ripple-btn">
-            Subscribe
-          </button>
-        </form>
-        <p style="margin-top:var(--space-md);font-size:0.75rem;color:var(--clr-text-dim)">
-          No spam, ever. Unsubscribe anytime.
-        </p>
+      <div class="stats-row">
+        <div class="stat-block" data-reveal>
+          <div class="stat-num">25+</div>
+          <div class="stat-lbl">Years of Craft</div>
+        </div>
+        <div class="stat-block" data-reveal data-delay="100">
+          <div class="stat-num">40+</div>
+          <div class="stat-lbl">Countries Served</div>
+        </div>
+        <div class="stat-block" data-reveal data-delay="200">
+          <div class="stat-num">500+</div>
+          <div class="stat-lbl">Product Varieties</div>
+        </div>
+        <div class="stat-block" data-reveal data-delay="300">
+          <div class="stat-num">2,000+</div>
+          <div class="stat-lbl">Artisans Employed</div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• FOOTER â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-  <footer class="footer">
+  <!-- ══════════════ PRE-FOOTER CTA ══════════════ -->
+  <section class="section-ivory">
+    <div class="container">
+      <div class="prefooter-cta" data-reveal="scale">
+        <div>
+          <p class="tag-label">Start a Conversation</p>
+          <h2 class="headline-md" style="margin-bottom:0">Your next product success<br>starts right here.</h2>
+        </div>
+        <a href="contact.html" class="btn-pill btn-pill-dark" style="padding:16px 36px;font-size:0.85rem">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div>
-          <div class="footer-brand-logo">Luxora</div>
-          <p class="footer-brand-desc">
-            Premium textiles for designers, creators, and dreamers. Woven with passion, delivered with care.
-          </p>
-          <div class="footer-social">
-            <a href="#" class="footer-social-link" aria-label="Instagram">
-              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/>
-              </svg>
-            </a>
-            <a href="#" class="footer-social-link" aria-label="Pinterest">
-              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.84.18-.77 1.22-5.17 1.22-5.17s-.31-.63-.31-1.56c0-1.46.85-2.55 1.9-2.55.9 0 1.33.67 1.33 1.48 0 .9-.57 2.25-.87 3.5-.25 1.04.52 1.89 1.54 1.89 1.85 0 3.09-2.36 3.09-5.15 0-2.13-1.44-3.62-3.51-3.62-2.39 0-3.79 1.79-3.79 3.65 0 .72.28 1.49.62 1.91.07.08.08.15.06.24l-.23.95c-.04.15-.13.18-.3.11-.89-.41-1.45-1.71-1.45-2.75 0-2.23 1.62-4.28 4.67-4.28 2.45 0 4.35 1.74 4.35 4.07 0 2.43-1.53 4.38-3.65 4.38-.71 0-1.38-.37-1.61-.8l-.44 1.64c-.16.61-.59 1.38-.88 1.85.66.2 1.36.31 2.08.31 5.52 0 10-4.48 10-10S17.52 2 12 2z"/>
-              </svg>
-            </a>
-            <a href="#" class="footer-social-link" aria-label="LinkedIn">
-              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
-              </svg>
-            </a>
+        <div class="footer-col footer-col--brand">
+          <div class="footer-logo">Tex Fine Imports</div>
+          <p class="footer-about">Premium textiles crafted in India, trusted by the world's leading retailers. Quality you can feel in every single thread.</p>
+          <p class="footer-addr">📍 Surat, Gujarat, India — 395 003</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="LinkedIn"   class="social-link">in</a>
+            <a href="#" aria-label="Instagram"  class="social-link">ig</a>
+            <a href="#" aria-label="WhatsApp"   class="social-link">wa</a>
           </div>
         </div>
 
-        <div>
-          <p class="footer-heading">Shop</p>
-          <ul class="footer-links">
-            <li><a href="products.html" class="footer-link">All Fabrics</a></li>
-            <li><a href="collections.html" class="footer-link">Collections</a></li>
-            <li><a href="products.html?cat=Silk" class="footer-link">Silk</a></li>
-            <li><a href="products.html?cat=Linen" class="footer-link">Linen</a></li>
-            <li><a href="products.html?cat=Velvet" class="footer-link">Velvet</a></li>
-            <li><a href="products.html?cat=Wool" class="footer-link">Wool</a></li>
+        <div class="footer-col">
+          <p class="footer-col-heading">Get in Touch</p>
+          <ul class="footer-nav">
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="products.html">Request a Sample</a></li>
+            <li><a href="contact.html">Bulk Enquiry</a></li>
+            <li><a href="about.html#sustainability">Sustainability</a></li>
           </ul>
         </div>
 
-        <div>
-          <p class="footer-heading">Company</p>
-          <ul class="footer-links">
-            <li><a href="about.html" class="footer-link">About Us</a></li>
-            <li><a href="about.html#sustainability" class="footer-link">Sustainability</a></li>
-            <li><a href="about.html#process" class="footer-link">Our Process</a></li>
-            <li><a href="contact.html" class="footer-link">Contact</a></li>
-            <li><a href="#" class="footer-link">Careers</a></li>
+        <div class="footer-col">
+          <p class="footer-col-heading">Explore</p>
+          <ul class="footer-nav">
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Careers</a></li>
           </ul>
         </div>
 
-        <div>
-          <p class="footer-heading">Support</p>
-          <ul class="footer-links">
-            <li><a href="#" class="footer-link">Shipping Info</a></li>
-            <li><a href="#" class="footer-link">Returns</a></li>
-            <li><a href="#" class="footer-link">FAQ</a></li>
-            <li><a href="#" class="footer-link">Care Guide</a></li>
-            <li><a href="contact.html" class="footer-link">Get in Touch</a></li>
-          </ul>
+        <div class="footer-col">
+          <p class="footer-col-heading">Stay Updated</p>
+          <p class="footer-newsletter-desc">Get the latest collections and industry insights delivered to your inbox.</p>
+          <form class="footer-form" id="footer-newsletter-form">
+            <input type="email" placeholder="Your email address" class="footer-input" aria-label="Email address" id="footer-email">
+            <button type="submit" class="footer-subscribe-btn">Subscribe →</button>
+          </form>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p class="footer-copyright">Â© 2026 Luxora Textiles. All rights reserved.</p>
+        <p>© 2026 Tex Fine Imports. All rights reserved.</p>
         <div class="footer-legal">
           <a href="#">Privacy Policy</a>
           <a href="#">Terms of Service</a>
-          <a href="#">Cookie Settings</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
-  <script src="js/panels.js"></script>
-  <script src="js/api.js" type="module"></script>
   <script>
-    // Render 4 featured products on home page
-    document.addEventListener('DOMContentLoaded', () => {
-      const products = [
-        { id:1, name:'Ivory Silk Charmeuse',  category:'Silk',   price:4800, oldPrice:6000, image:'assets/images/fabric_silk.png',   badges:['New','Sale'], description:'Exquisitely smooth charmeuse silk with a luminous satin finish.', rating:5, reviews:48 },
-        { id:2, name:'Natural Linen Weave',   category:'Linen',  price:2400, oldPrice:null, image:'assets/images/fabric_linen.png',  badges:['Organic'],   description:'Breathable European flax linen with artisanal texture.', rating:4, reviews:36 },
-        { id:3, name:'Emerald Velvet Crush',  category:'Velvet', price:6200, oldPrice:null, image:'assets/images/fabric_velvet.png', badges:['Premium'],   description:'Rich 500gsm Italian velvet with deep lustrous pile.', rating:5, reviews:29 },
-        { id:4, name:'Cloud Cotton Muslin',   category:'Cotton', price:1800, oldPrice:2200, image:'assets/images/fabric_cotton.png', badges:['Sale','Eco'],description:'Ultra-soft GOTS certified organic cotton muslin.', rating:4, reviews:72 },
-      ];
+    // ─── Navbar scroll ───
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 40);
+    }, { passive: true });
 
-      window._homeProducts = products;
-      const grid = document.getElementById('home-products-grid');
-      if (!grid) return;
+    // ─── Hero loaded ───
+    document.getElementById('hero').classList.add('loaded');
 
-      grid.innerHTML = products.map(p => {
-        const stars = Array.from({length:5}, (_, i) =>
-          `<svg width="12" height="12" fill="${i < p.rating ? '#c9a96e' : 'none'}" stroke="#c9a96e" stroke-width="2" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`
-        ).join('');
-        const badges = p.badges.map(b =>
-          `<span class="badge ${b === 'Sale' ? 'badge-new' : 'badge-gold'}">${b}</span>`
-        ).join('');
-        const priceHtml = p.oldPrice
-          ? `<span class="old-price">&#8377;${p.oldPrice.toLocaleString('en-IN')}</span> &#8377;${p.price.toLocaleString('en-IN')}`
-          : `&#8377;${p.price.toLocaleString('en-IN')}`;
+    // ─── Hamburger ───
+    const hamburger = document.getElementById('nav-hamburger');
+    const mobileMenu = document.getElementById('nav-mobile-menu');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+    });
 
-        return `
-          <div class="product-card tilt-card hover-sweep">
-            <div class="product-card-image">
-              <img src="${p.image}" alt="${p.name}" loading="lazy">
-              <div class="product-card-overlay">
-                <div class="product-card-actions">
-                  <button class="product-card-quick-view ripple-btn" data-home-action="cart" data-home-id="${p.id}">Add to Cart</button>
-                  <button class="product-card-wishlist" data-home-action="wish" data-home-id="${p.id}" title="Wishlist">
-                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-                  </button>
-                </div>
-              </div>
-              <div class="product-card-badges">${badges}</div>
-            </div>
-            <div class="product-card-body">
-              <p class="product-card-category">${p.category}</p>
-              <h3 class="product-card-title"><a href="product-detail.html?id=${p.id}">${p.name}</a></h3>
-              <p class="product-card-desc">${p.description}</p>
-              <div class="product-card-footer">
-                <div class="product-card-price">
-                  ${priceHtml}
-                  <span style="font-size:0.7rem;font-weight:400;color:var(--clr-text-muted)">/mtr</span>
-                </div>
-                <div class="product-card-rating">${stars}<span style="color:var(--clr-text-dim);font-size:0.7rem;margin-left:4px">(${p.reviews})</span></div>
-              </div>
-            </div>
-          </div>`;
-      }).join('');
-
-      // Event delegation â€” no complex inline JS
-      grid.addEventListener('click', e => {
-        const btn = e.target.closest('[data-home-action]');
-        if (!btn) return;
-        const id      = parseInt(btn.getAttribute('data-home-id'));
-        const action  = btn.getAttribute('data-home-action');
-        const product = (window._homeProducts || []).find(x => x.id === id);
-        if (!product) return;
-        if (action === 'cart') window.addToCart?.(product);
-        if (action === 'wish') window.addToWishlist?.(product);
+    // ─── Reveal on scroll ───
+    const revealEls = document.querySelectorAll('[data-reveal]');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('revealed');
+          observer.unobserve(e.target);
+        }
       });
+    }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+    revealEls.forEach(el => observer.observe(el));
 
-      // 3D tilt
-      if (window.innerWidth > 768) {
-        grid.querySelectorAll('.tilt-card').forEach(card => {
-          card.addEventListener('mousemove', e => {
-            const r = card.getBoundingClientRect();
-            const x = ((e.clientX - r.left) / r.width  - 0.5) * 12;
-            const y = ((e.clientY - r.top)  / r.height - 0.5) * -12;
-            card.style.transform = `perspective(1000px) rotateX(${y}deg) rotateY(${x}deg) scale(1.01)`;
-          });
-          card.addEventListener('mouseleave', () => { card.style.transform = ''; });
-        });
+    // ─── Footer newsletter ───
+    document.getElementById('footer-newsletter-form').addEventListener('submit', e => {
+      e.preventDefault();
+      const email = document.getElementById('footer-email').value;
+      if (email) {
+        showToast('Subscribed!', 'Thank you for joining us.');
+        e.target.reset();
       }
     });
+
+    // ─── Toast ───
+    function showToast(title, msg) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = 'toast';
+      toast.innerHTML = `<div><p style="font-weight:600;font-size:.875rem;margin-bottom:2px">${title}</p><p style="font-size:.75rem;opacity:.65">${msg}</p></div>`;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.classList.add('removing');
+        setTimeout(() => toast.remove(), 350);
+      }, 3200);
+    }
   </script>
 </body>
 </html>
